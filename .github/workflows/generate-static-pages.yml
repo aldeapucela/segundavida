@@ -24,8 +24,6 @@ on:
         description: "Public item ID that must be verified after deployment"
         required: false
         type: string
-  schedule:
-    - cron: "17 4 * * *"
 
 permissions:
   actions: read
